@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Haura Ismi Falihah</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+        body { background-color: #f4f4f4; display: flex; justify-content: center; padding: 20px; }
+
+        /* Container Utama */
+        .container {
+            width: 900px;
+            background: #fff;
+            display: flex;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+            min-height: 1200px; /* Membuat tampilan tinggi dan penuh */
+        }
+
+        /* SISI KIRI (DARK & PINK) */
+        .sidebar {
+            width: 35%;
+            background-color: #333333;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Foto Profil Lingkaran */
+        .photo-container {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 10px solid white;
+            object-fit: cover; /* Biar foto tidak gepeng */
+            background-color: #ccc;
+        }
+
+        .contact-box { background-color: #e91e63; padding: 25px; margin-top: 20px; }
+        .contact-box h3 { font-style: italic; margin-bottom: 15px; border-bottom: 1px solid #ff80ab; }
+
+        .info-detail { padding: 30px; line-height: 1.6; }
+        .info-detail h4 { color: #e91e63; font-size: 12px; letter-spacing: 1px; margin-top: 15px; }
+
+        .skill-box { background-color: #e91e63; padding: 30px; flex-grow: 1; }
+        .skill-item { display: flex; justify-content: space-between; margin-bottom: 15px; }
+
+        /* SISI KANAN (WHITE) */
+        .main {
+            width: 65%;
+            padding: 40px;
+        }
+
+        .header-name {
+            background-color: #333;
+            color: white;
+            padding: 30px;
+            margin-left: -40px;
+            margin-bottom: 40px;
+            border-top-right-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        .num-circle {
+            background: #e91e63;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        .timeline { margin-bottom: 50px; }
+        .entry { display: flex; margin-bottom: 30px; }
+        .year {
+            min-width: 120px;
+            background: #e91e63;
+            color: white;
+            height: fit-content;
+            padding: 5px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 12px;
+            margin-right: 20px;
+        }
+        .content h4 { text-transform: uppercase; color: #333; margin-bottom: 5px; }
+        .content p { font-size: 14px; color: #666; line-height: 1.5; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="sidebar">
+            <div class="photo-container">
+                <img src="foto-haura.jpg.jpeg" alt="Foto-Haura.jpg." class="profile-img">
+            </div>
+
+            <div class="contact-box">
+                <h3>Contact me</h3>
+                <p style="font-size: 13px;">Mahasiswa aktif yang memiliki minat pada pengembangan web dan desain digital.</p>
+            </div>
+
+            <div class="info-detail">
+                <h4>ALAMAT</h4>
+                <p>Ciamis, JAWA BARAT</p>
+                <h4>TTL</h4>
+                <p>26 Juli 2005</p>
+                <h4>AGAMA</h4>
+                <p>Islam</p>
+                <h4>HOBI</h4>
+                <p>Desain konten, belajar teknologi, adventure</p>
+            </div>
+
+            <div class="skill-box">
+                <h3 style="font-style: italic; margin-bottom: 20px;">Pro Skills</h3>
+                <div class="skill-item"><span>HTML</span> <span>●●●●●</span></div>
+                <div class="skill-item"><span>CSS</span> <span>●●●●○</span></div>
+                <div class="skill-item"><span>JS</span> <span>●●●○○</span></div>
+                <div class="skill-item"><span>OFFICE</span> <span>●●●●●</span></div>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="header-name">
+                <h1 style="letter-spacing: 5px;">HAURA ISMI FALIHAH</h1>
+                <p style="letter-spacing: 2px; color: #ff80ab;">STUDENT & WEB ENTHUSIAST</p>
+            </div>
+
+            <div class="section-header">
+                <div class="num-circle">1</div>
+                <h2>EDUCATION</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="entry">
+                    <div class="year">Sekarang</div>
+                    <div class="content">
+                        <h4>Politeknik Manahijul Huda</h4>
+                        <p>Mengembangkan keahlian di bidang teknologi informasi dan pemrograman web.</p>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="year">Menengah Atas</div>
+                    <div class="content">
+                        <h4>SMA Terpadu Manahijul Huda</h4>
+                        <p>Aktif dalam pengembangan diri dan organisasi sekolah.</p>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="year">Menengah Pertama</div>
+                    <div class="content">
+                        <h4>SMP Terpadu Manahijul Huda</h4>
+                        <p>Menempuh pendidikan dasar menengah dengan prestasi baik.</p>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="year">Sekolah Dasar Negri</div>
+                    <div class="content">
+                        <h4>SDN 3 Cihaurbeuti</h4>
+                        <p>lulus dengan hasil yang memuaskan,dan aktif dalam ekstrakulikuler pramuka</p>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="year">Kanak-kanak</div>
+                    <div class="content">
+                        <h4>TK AL-Ghazali</h4>
+                        <p>Memulai pendidikan usia dini.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header">
+                <div class="num-circle">2</div>
+                <h2>EXPERIENCE & ORG</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="entry">
+                    <div class="year">Kepanitiaan</div>
+                    <div class="content">
+                        <h4>Panitia Kegiatan Kampus</h4>
+                        <p>Bertanggung jawab dalam manajemen acara dan koordinasi tim lapangan.</p>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="year">Proyek</div>
+                    <div class="content">
+                        <h4>Website Sederhana</h4>
+                        <p>Membangun portofolio berbasis web menggunakan HTML, CSS, dan dasar JavaScript.</p>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="year">Organisasi</div>
+                    <div class="content">
+                        <h4>Kepemimpinan</h4>
+                        <p>Aktif dalam perencanaan dan pelaksanaan kegiatan sekolah serta penguatan kerja tim.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
